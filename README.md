@@ -6,6 +6,12 @@
 
 ## 🎬 Navegação real no sistema
 
+## 🎥 Vídeo narrado (49s)
+
+![video](assets/demo.mp4)
+
+## 🖼️ Navegação em GIF
+
 ![Demo](assets/demo-neoerp.gif)
 
 ## Telas reais
