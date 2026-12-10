@@ -8,7 +8,7 @@
 
 ## 🎥 Vídeo narrado (49s)
 
-![video](assets/demo.mp4)
+https://github.com/user-attachments/assets/b06ac7f2-adaa-44e3-96e6-f238e5889e15
 
 ## 🖼️ Navegação em GIF
 
